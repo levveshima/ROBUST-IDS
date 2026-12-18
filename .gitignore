@@ -1,0 +1,6 @@
+data/
+*.pcap_ISCX.csv
+MachineLearningCSV*
+.venv/
+__pycache__/
+.ipynb_checkpoints/

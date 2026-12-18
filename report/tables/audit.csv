@@ -1,0 +1,10 @@
+Finding,Count,Conclusion
+Exact duplicate rows,"331,200",Remove before splitting
+Conflicting feature vectors,719,Cannot be learned; decide drop / keep
+NaN values,"1,358",Impute using train only
+Infinity values,"4,376","Turn into NaN, then impute"
+Columns with negative values,13,Clip; flag the -1 window sentinel
+Constant columns,8,Remove (fitted on train)
+Identical columns,14,Keep one of each
+Broken label strings,3,Repair characters
+Destination Port present,yes,Shortcut risk; drop

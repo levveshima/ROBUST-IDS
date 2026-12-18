@@ -1,0 +1,15 @@
+attack,LogReg,HGB,MLP
+Bot,0 / 219,117 / 219,128 / 219
+DDoS,19271 / 19317,19307 / 19317,19304 / 19317
+DoS GoldenEye,1174 / 1525,1523 / 1525,1522 / 1525
+DoS Hulk,25070 / 25822,25728 / 25822,25671 / 25822
+DoS Slowhttptest,656 / 779,776 / 779,772 / 779
+DoS slowloris,676 / 784,784 / 784,780 / 784
+FTP-Patator,528 / 873,870 / 873,871 / 873
+Heartbleed,0 / 1,1 / 1,1 / 1
+Infiltration,0 / 4,2 / 4,0 / 4
+PortScan,145 / 302,299 / 302,298 / 302
+SSH-Patator,26 / 489,484 / 489,463 / 489
+Web Attack - Brute Force,0 / 220,208 / 220,201 / 220
+Web Attack - Sql Injection,0 / 3,0 / 3,1 / 3
+Web Attack - XSS,1 / 89,84 / 89,83 / 89
