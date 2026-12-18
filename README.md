@@ -24,5 +24,3 @@ TODO: CPU, RAM, OS, total run time.
 ## Outputs
 `report/figures/`, `report/tables/`, `splits/manifest.csv.gz`
 
-## AI disclosure
-Claude (Anthropic) generated the initial notebook code and README. TODO: what the team verified and changed.
