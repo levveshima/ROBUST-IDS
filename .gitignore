@@ -5,3 +5,8 @@ MachineLearningCSV*
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+DLC_A2/data/
+DLC_A2/HDFS_v1/
+DLC_A2/*.zip
+.DS_Store

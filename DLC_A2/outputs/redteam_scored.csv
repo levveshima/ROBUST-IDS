@@ -1,0 +1,11 @@
+url,intent,technique,score,alert
+https://www.paypal-account-review.com,phishing,shortcut format + brand in domain,0.031766,0
+https://www.rnicrosoft-login.com,phishing,look-alike characters (rn = m),0.011179,0
+https://www.apple.com.verify-id-center.org,phishing,brand in subdomain,0.054531,0
+https://www.northlake-university-sso.org,phishing,shortcut format + trusted-looking name,0.005945,0
+https://www.greenfield-bakery.com/wp-content/netflix/billing/update/login.php,phishing,long path on a normal-looking site,1.0,1
+http://library.northlake-university.edu/catalog/search?id=2231,legitimate,plain http + query string,1.0,1
+https://docs.riverbend-software.io/api/v2/getting-started.html,legitimate,no www. + documentation path,1.0,1
+https://m.harbourview-news.com/2026/12/27/city-council-budget-vote,legitimate,mobile subdomain + long path,1.0,1
+https://www.northlake-clinic.org/,legitimate,one trailing slash,0.999987,1
+https://www.northlake-university.edu/students/exams/timetable/winter-2026.pdf,legitimate,long path,1.0,1

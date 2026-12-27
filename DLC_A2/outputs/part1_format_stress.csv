@@ -1,0 +1,9 @@
+validation URLs,share flagged
+"legitimate, unchanged",0.0002957704821058858
+"legitimate, www. removed",0.9998521147589471
+"legitimate, https -> http",1.0
+"legitimate, one trailing / added",1.0
+"legitimate, + /about/contact.html",1.0
+"phishing, unchanged",0.9957599045978535
+"phishing, rewritten to https://www.",0.4888697495693653
+"phishing, https://www. + host only",0.2717636146813303

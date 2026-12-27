@@ -1,0 +1,10 @@
+{
+  "cnn": 0.4116005163263865,
+  "tfidf_lr": 0.19001007080078125,
+  "best_C": 1,
+  "L": 75,
+  "V": 73,
+  "cnn_parameters": 23073,
+  "best_epoch": 6,
+  "val_pr_auc_same_format": 0.8434869314073159
+}
